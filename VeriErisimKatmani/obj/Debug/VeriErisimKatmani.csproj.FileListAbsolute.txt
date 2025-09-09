@@ -1,0 +1,6 @@
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\VeriErisimKatmani\bin\Debug\VeriErisimKatmani.dll
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\VeriErisimKatmani\bin\Debug\VeriErisimKatmani.pdb
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\VeriErisimKatmani\obj\Debug\VeriErisimKatmani.csproj.AssemblyReference.cache
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\VeriErisimKatmani\obj\Debug\VeriErisimKatmani.csproj.CoreCompileInputs.cache
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\VeriErisimKatmani\obj\Debug\VeriErisimKatmani.dll
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\VeriErisimKatmani\obj\Debug\VeriErisimKatmani.pdb

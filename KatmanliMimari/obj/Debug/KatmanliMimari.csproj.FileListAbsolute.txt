@@ -1,0 +1,10 @@
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\bin\Debug\KatmanliMimari.exe.config
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\bin\Debug\KatmanliMimari.exe
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\bin\Debug\KatmanliMimari.pdb
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\bin\Debug\VeriErisimKatmani.dll
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\bin\Debug\VeriErisimKatmani.pdb
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\obj\Debug\KatmanliMimari.csproj.AssemblyReference.cache
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\obj\Debug\KatmanliMimari.csproj.CoreCompileInputs.cache
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\obj\Debug\Katmanli.CE2DE2A3.Up2Date
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\obj\Debug\KatmanliMimari.exe
+C:\Users\kaana\OneDrive\Belgeler\GitHub\KatmanliMimariVeDataAccessLayer\KatmanliMimari\obj\Debug\KatmanliMimari.pdb

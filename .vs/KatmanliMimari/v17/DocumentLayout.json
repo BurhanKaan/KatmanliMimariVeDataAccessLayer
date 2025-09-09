@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F457B520-5A54-4F68-99B8-8A7189A45BEB}|VeriErisimKatmani\\VeriErisimKatmani.csproj|C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\verierisimkatmani\\\u0130slemsinifi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F457B520-5A54-4F68-99B8-8A7189A45BEB}|VeriErisimKatmani\\VeriErisimKatmani.csproj|solutionrelative:verierisimkatmani\\\u0130slemsinifi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F457B520-5A54-4F68-99B8-8A7189A45BEB}|VeriErisimKatmani\\VeriErisimKatmani.csproj|c:\\users\\kaana\\onedrive\\belgeler\\github\\katmanlimimarivedataaccesslayer\\verierisimkatmani\\urun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F457B520-5A54-4F68-99B8-8A7189A45BEB}|VeriErisimKatmani\\VeriErisimKatmani.csproj|solutionrelative:verierisimkatmani\\urun.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45DA3A9C-7F44-4AAD-88AA-5E9BFA4409FC}|KatmanliMimari\\KatmanliMimari.csproj|C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\katmanlimimari\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45DA3A9C-7F44-4AAD-88AA-5E9BFA4409FC}|KatmanliMimari\\KatmanliMimari.csproj|solutionrelative:katmanlimimari\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F457B520-5A54-4F68-99B8-8A7189A45BEB}|VeriErisimKatmani\\VeriErisimKatmani.csproj|C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\verierisimkatmani\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F457B520-5A54-4F68-99B8-8A7189A45BEB}|VeriErisimKatmani\\VeriErisimKatmani.csproj|solutionrelative:verierisimkatmani\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F457B520-5A54-4F68-99B8-8A7189A45BEB}|VeriErisimKatmani\\VeriErisimKatmani.csproj|C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\verierisimkatmani\\baglantiyollari.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F457B520-5A54-4F68-99B8-8A7189A45BEB}|VeriErisimKatmani\\VeriErisimKatmani.csproj|solutionrelative:verierisimkatmani\\baglantiyollari.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Urun.cs",
+              "DocumentMoniker": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\VeriErisimKatmani\\Urun.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatmani\\Urun.cs",
+              "ToolTip": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\VeriErisimKatmani\\Urun.cs",
+              "RelativeToolTip": "VeriErisimKatmani\\Urun.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T10:38:22.964Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BaglantiYollari.cs",
+              "DocumentMoniker": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\VeriErisimKatmani\\BaglantiYollari.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatmani\\BaglantiYollari.cs",
+              "ToolTip": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\VeriErisimKatmani\\BaglantiYollari.cs",
+              "RelativeToolTip": "VeriErisimKatmani\\BaglantiYollari.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T10:37:47.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u0130slemSinifi.cs",
+              "DocumentMoniker": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\VeriErisimKatmani\\\u0130slemSinifi.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatmani\\\u0130slemSinifi.cs",
+              "ToolTip": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\VeriErisimKatmani\\\u0130slemSinifi.cs",
+              "RelativeToolTip": "VeriErisimKatmani\\\u0130slemSinifi.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T10:37:43.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Kategori.cs",
+              "DocumentMoniker": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\VeriErisimKatmani\\Kategori.cs",
+              "RelativeDocumentMoniker": "VeriErisimKatmani\\Kategori.cs",
+              "ToolTip": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\VeriErisimKatmani\\Kategori.cs",
+              "RelativeToolTip": "VeriErisimKatmani\\Kategori.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T10:37:46.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\KatmanliMimari\\Program.cs",
+              "RelativeDocumentMoniker": "KatmanliMimari\\Program.cs",
+              "ToolTip": "C:\\Users\\kaana\\OneDrive\\Belgeler\\GitHub\\KatmanliMimariVeDataAccessLayer\\KatmanliMimari\\Program.cs",
+              "RelativeToolTip": "KatmanliMimari\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T10:37:05.994Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
